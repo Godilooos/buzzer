@@ -18,3 +18,7 @@ Dans wrangler.jsonc -> "MASTER_CODE". Après modification : npx wrangler deploy.
 - Cadenas : bloque / débloque les buzzers (pendant l'intro par exemple).
 - Croix sur une ligne : retire ce buzz (mauvaise réponse), le suivant remonte.
 - Icône QR : affiche un QR code pour que les potes rejoignent.
+
+## Déploiement automatique
+Le Worker "buzzer" sur Cloudflare est relié à ce dépôt GitHub : chaque commit sur main est mis en ligne tout seul.
+Adresse : https://buzzer.jeannot598.workers.dev
